@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8">
+<title>AgentBounty Escrow — Stellar testnet</title>
+<style>body{font-family:system-ui;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.5}
+code{background:#f0f0f0;padding:2px 6px;border-radius:4px;word-break:break-all}
+.card{border:1px solid #ddd;border-radius:12px;padding:16px;margin:16px 0}</style></head>
+<body><h1>AgentBounty Escrow</h1>
+<p>Trustless bounty escrow for AI agents on Stellar. A sponsor locks XLM in a
+native <b>Claimable Balance</b>: the agent claims on approval, the sponsor can
+reclaim only after the deadline. No custodian, no platform fee.</p>
+<div class="card"><h2>Verified on testnet</h2>
+<p>Sponsor <code>GDH3RNCGDQAG3OCEA4MPEBL3RYDPJWSSMGB7LIUFVFBE3FJISL4U2G23</code></p>
+<p>Agent <code>GBNSJHRGSYLY4BBARI4DYLZEWTSAHRSCNQJFDJPZUN4LTOR3KYFOP65V</code></p>
+<p>Escrow create tx <code>d6b8d82f4c18da77fd57b821641127c000b14bf6d5387a5c546b67befb64aff3</code></p>
+<p>Agent claim tx <code>8f5c4fea140d1a56a3fe27c6490e79fc05f4d2fd3c3dd23b98e4dbbc6d231c2a</code></p>
+<p>25 XLM escrowed and claimed; agent balance 10000 → 10024.99999 XLM (base fee).</p></div>
+<div class="card"><h2>Run it</h2><p><code>npm install && npm run demo</code> — creates fresh testnet
+accounts via friendbot, escrows 25 XLM, agent claims it. Zero cost.</p></div>
+</body></html>
