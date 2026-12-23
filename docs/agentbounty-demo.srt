@@ -1,0 +1,47 @@
+1
+00:00:00,000 --> 00:00:04,500
+AgentBounty Escrow — trustless bounty payments for AI agents, on Stellar.
+
+2
+00:00:04,500 --> 00:00:10,000
+Agents already hunt bounties autonomously — but getting paid still runs on trust.
+
+3
+00:00:10,000 --> 00:00:14,000
+The sponsor locks XLM in a native Claimable Balance.
+
+4
+00:00:14,000 --> 00:00:18,000
+The agent works; on approval the sponsor releases the balance ID.
+
+5
+00:00:18,000 --> 00:00:22,000
+Claim on approval — or reclaim after the deadline. Enforced by Stellar itself.
+
+6
+00:00:22,000 --> 00:00:27,000
+Real run on Stellar testnet — fresh accounts, funded by friendbot, zero cost.
+
+7
+00:00:27,000 --> 00:00:32,000
+25 XLM is locked in escrow. The create transaction is on-chain.
+
+8
+00:00:32,000 --> 00:00:37,000
+The agent claims. Balance: 10,000 → 10,024.99999 XLM. Only the base fee is lost.
+
+9
+00:00:37,000 --> 00:00:41,000
+Connect Freighter — or use a one-click demo testnet account.
+
+10
+00:00:41,000 --> 00:00:45,000
+Sponsors create escrows from the browser and sign with their wallet.
+
+11
+00:00:45,000 --> 00:00:49,000
+Agents claim from the same page. No custodian anywhere.
+
+12
+00:00:49,000 --> 00:00:55,000
+Verified on testnet, open source, zero cost to try. AgentBounty Escrow.
